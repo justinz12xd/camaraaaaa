@@ -4,6 +4,14 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 type DocumentType = 'receta' | 'acta';
 
+const palette = {
+  base: '#FFFFFF',
+  soft: '#EFE7DA',
+  medium: '#E1DACA',
+  muted: '#C1B6A3',
+  accent: '#B3907A',
+};
+
 export default function HomeScreen() {
   const goToRegister = (type: DocumentType) => {
     router.push({
@@ -53,7 +61,7 @@ export default function HomeScreen() {
 const styles = StyleSheet.create({
   safeArea: {
     flex: 1,
-    backgroundColor: '#EAF7F8',
+    backgroundColor: palette.base,
   },
   container: {
     flex: 1,
@@ -63,19 +71,23 @@ const styles = StyleSheet.create({
   },
   heroCard: {
     alignItems: 'center',
-    backgroundColor: '#FFFFFF',
+    backgroundColor: palette.soft,
+    borderColor: palette.medium,
+    borderWidth: 1,
     borderRadius: 28,
     paddingHorizontal: 24,
     paddingVertical: 36,
-    shadowColor: '#0E7490',
+    shadowColor: palette.accent,
     shadowOffset: { width: 0, height: 10 },
-    shadowOpacity: 0.12,
+    shadowOpacity: 0.15,
     shadowRadius: 24,
     elevation: 5,
   },
   iconCircle: {
     alignItems: 'center',
-    backgroundColor: '#DCFCE7',
+    backgroundColor: palette.base,
+    borderColor: palette.medium,
+    borderWidth: 1,
     borderRadius: 42,
     height: 84,
     justifyContent: 'center',
@@ -86,27 +98,29 @@ const styles = StyleSheet.create({
     fontSize: 42,
   },
   title: {
-    color: '#075985',
+    color: palette.accent,
     fontSize: 34,
     fontWeight: '800',
     marginBottom: 12,
     textAlign: 'center',
   },
   description: {
-    color: '#475569',
+    color: palette.muted,
     fontSize: 16,
     lineHeight: 24,
     maxWidth: 330,
     textAlign: 'center',
   },
   actionsCard: {
-    backgroundColor: '#FFFFFF',
+    backgroundColor: palette.soft,
+    borderColor: palette.medium,
+    borderWidth: 1,
     borderRadius: 24,
     gap: 14,
     padding: 18,
   },
   sectionTitle: {
-    color: '#0F172A',
+    color: palette.accent,
     fontSize: 18,
     fontWeight: '700',
     marginBottom: 4,
@@ -121,11 +135,11 @@ const styles = StyleSheet.create({
     paddingHorizontal: 18,
   },
   primaryButton: {
-    backgroundColor: '#0284C7',
+    backgroundColor: palette.accent,
   },
   secondaryButton: {
-    backgroundColor: '#ECFDF5',
-    borderColor: '#34D399',
+    backgroundColor: palette.base,
+    borderColor: palette.muted,
     borderWidth: 1,
   },
   buttonIcon: {
@@ -137,7 +151,7 @@ const styles = StyleSheet.create({
     fontWeight: '800',
   },
   secondaryButtonText: {
-    color: '#047857',
+    color: palette.muted,
     fontSize: 17,
     fontWeight: '800',
   },
