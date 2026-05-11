@@ -3,10 +3,10 @@ import { StyleSheet, Text, View } from 'react-native';
 
 const palette = {
   base: '#FFFFFF',
-  soft: '#EFE7DA',
-  medium: '#E1DACA',
-  muted: '#C1B6A3',
-  accent: '#B3907A',
+  soft: '#F7FBFF',
+  medium: '#DFF0FF',
+  muted: '#5B6B7F',
+  accent: '#1565C0',
 };
 
 export default function ModalScreen() {
