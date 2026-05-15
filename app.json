@@ -12,7 +12,8 @@
       "supportsTablet": true,
       "infoPlist": {
         "NSCameraUsageDescription": "Registro Médico necesita acceso a la cámara para fotografiar recetas y actas médicas.",
-        "NSPhotoLibraryUsageDescription": "Registro Médico necesita acceso a la galería para seleccionar evidencias médicas."
+        "NSPhotoLibraryUsageDescription": "Registro Médico necesita acceso a la galería para seleccionar evidencias médicas.",
+        "NSLocationWhenInUseUsageDescription": "Registro Médico necesita tu ubicación para confirmar tu dirección actual."
       }
     },
     "android": {
@@ -48,6 +49,12 @@
         {
           "cameraPermission": "Registro Médico necesita acceso a la cámara para fotografiar recetas y actas médicas.",
           "photosPermission": "Registro Médico necesita acceso a la galería para seleccionar evidencias médicas."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Registro Médico necesita tu ubicación para confirmar tu dirección actual."
         }
       ]
     ],

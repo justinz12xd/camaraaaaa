@@ -6,6 +6,7 @@ export default function AppLayout() {
       <Stack.Screen name="index" />
       <Stack.Screen name="register" />
       <Stack.Screen name="history" />
+      <Stack.Screen name="accelerometer" />
     </Stack>
   );
 }
